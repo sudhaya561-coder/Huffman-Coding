@@ -33,7 +33,7 @@ Generate unique binary codes for each character by traversing the Huffman Tree a
 
 ```python
 # Step 1: Get the input string
-input_string = "huffman coding"  # Example input string
+input_string = "UDHAYA"  # Example input string
 
 # Step 2: Calculate frequency of each character in the input string
 frequency = {}
@@ -81,7 +81,8 @@ for char, code in huffman_codes.items():
     print(f"    {char}    |    {code}")
 ```
 ## Output
-<img width="258" height="287" alt="image" src="https://github.com/user-attachments/assets/ef21a2c7-5f92-4cb9-b55d-59327bd0b8f8" />
+<img width="295" height="162" alt="image" src="https://github.com/user-attachments/assets/3f89e0cd-a818-4f3b-8c84-aa7d6b1949a4" />
+
 
 
 
